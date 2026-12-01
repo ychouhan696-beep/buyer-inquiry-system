@@ -36,6 +36,7 @@ const caseStudies: CaseStudy[] = [
     stats: [
       { value: "₹1.57L", label: "Ad Spend" },
       { value: "97", label: "Form Leads" },
+      { value: "~₹612", label: "Cost / Lead" },
     ],
     screenshot: "/images/case-study-2-eon.png",
     alt: "Meta Ads Manager campaign results for EON",

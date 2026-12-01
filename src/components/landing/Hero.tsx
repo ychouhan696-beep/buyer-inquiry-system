@@ -2,7 +2,7 @@ import { PrimaryButton, SecondaryButton } from "./landing-primitives";
 
 const stats = [
   { value: "3.5+ Years", label: "Industry Experience" },
-  { value: "16,700+", label: "Total Buyer Leads Generated" },
+  { value: "27,000+", label: "Total Buyer Leads Generated" },
   { value: "₹1.4 Cr+", label: "Total Ad Spend Managed" },
   { value: "Real Estate", label: "Industry Focus" },
 ];

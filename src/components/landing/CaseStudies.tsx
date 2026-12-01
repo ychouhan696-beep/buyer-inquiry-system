@@ -22,11 +22,11 @@ const caseStudies: CaseStudy[] = [
     title: "OM Enclave 5, Gated Plotting Project",
     line: "Fully gated plots 100-250 sq yd in Greater Noida, near Jewar Airport.",
     stats: [
-      { value: "₹66.3L", label: "Ad Spend" },
-      { value: "27,454", label: "Form Leads" },
-      { value: "~₹241", label: "Cost / Lead" },
+      { value: "₹66.29L", label: "Ad Spend" },
+      { value: "27,354", label: "Form Leads" },
+      { value: "~₹242", label: "Cost / Lead" },
     ],
-    screenshot: "/images/case-study-1.png",
+    screenshot: "/images/case-study-1-om-enclave-5.png",
     alt: "Meta Ads Manager campaign results for OM Enclave 5",
   },
   {
@@ -35,10 +35,9 @@ const caseStudies: CaseStudy[] = [
     line: "Commercial units in Noida, near expressway + 3 metro stations.",
     stats: [
       { value: "₹1.57L", label: "Ad Spend" },
-      { value: "234", label: "Enquiries" },
-      { value: "~₹670", label: "Cost / Enquiry" },
+      { value: "97", label: "Form Leads" },
     ],
-    screenshot: "/images/case-study-2.png",
+    screenshot: "/images/case-study-2-eon.png",
     alt: "Meta Ads Manager campaign results for EON",
   },
 ];
@@ -89,7 +88,7 @@ function CaseStudyCard({ study }: { study: CaseStudy }) {
       </p>
 
       <div className="mt-auto pt-6">
-        <div className="overflow-hidden rounded-2xl border border-border bg-background">
+        <div className="overflow-hidden rounded-2xl">
           <button
             ref={triggerRef}
             type="button"
